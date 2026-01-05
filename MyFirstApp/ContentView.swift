@@ -55,7 +55,7 @@ struct ContentView: View {
                         }
                     }
                 }
-                .navigationTitle("My To-Do List")
+                .navigationTitle("My 2026 tasks")
             }
             .tabItem {
                 Image(systemName: "list.bullet")
